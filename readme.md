@@ -1,3 +1,4 @@
 ##git learning
 git 
-#Bug changes
+Bug code changes updated nowcl
+Git Status
