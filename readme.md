@@ -1,3 +1,3 @@
 ##git learning
-git git
-#this is change from feature branch
+git 
+This is updated for feauture branch
